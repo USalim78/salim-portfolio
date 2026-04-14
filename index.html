@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohd Salim Usmani — Data Analyst</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">S<span class="dot">.</span></div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certs</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-status"><span class="pulse"></span>Open to work</div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-text">DATA</div>
+    <div class="hero-content">
+      <div class="hero-tag"><span class="tag-line"></span>Data Analyst & ML Enthusiast</div>
+      <h1 class="hero-name">
+        <span class="line-wrap"><span class="reveal-line">Mohd Salim</span></span>
+        <span class="line-wrap accent-line"><span class="reveal-line">Usmani<em>.</em></span></span>
+      </h1>
+      <p class="hero-subtitle">Turning raw data into <span class="highlight">actionable insights</span> — with Python, Power BI, SQL & Machine Learning.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-target="3">0</span><span class="stat-label">Projects</span></div>
+      <div class="stat"><span class="stat-num" data-target="7">0</span><span class="stat-label">Certifications</span></div>
+      <div class="stat"><span class="stat-num" data-target="8">0</span><span class="stat-label">Tools Mastered</span></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-label">01 — About</div>
+    <div class="about-grid">
+      <div class="about-left">
+        <div class="avatar-box">
+          <div class="avatar-inner">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="80" r="45" fill="var(--accent)" opacity="0.15"/>
+              <circle cx="100" cy="75" r="38" fill="var(--accent)" opacity="0.25"/>
+              <ellipse cx="100" cy="180" rx="65" ry="40" fill="var(--accent)" opacity="0.1"/>
+              <circle cx="100" cy="72" r="30" fill="var(--fg)" opacity="0.8"/>
+              <ellipse cx="100" cy="155" rx="55" ry="38" fill="var(--fg)" opacity="0.6"/>
+              <!-- glasses -->
+              <rect x="70" y="66" width="22" height="14" rx="5" fill="none" stroke="var(--bg)" stroke-width="2"/>
+              <rect x="108" y="66" width="22" height="14" rx="5" fill="none" stroke="var(--bg)" stroke-width="2"/>
+              <line x1="92" y1="73" x2="108" y2="73" stroke="var(--bg)" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="avatar-ring"></div>
+          <div class="avatar-tag">Mumbai, IN</div>
+        </div>
+      </div>
+      <div class="about-right">
+        <h2>Passionate about data,<br/><em>obsessed with patterns.</em></h2>
+        <p>I'm a Computer Science graduate pursuing dual master's degrees — one in Data Science & AI and another in Computer Science — at the University of Mumbai. With hands-on internship experience and a strong project portfolio, I build tools that help businesses make smarter, faster decisions.</p>
+        <p>From designing interactive Power BI dashboards to training machine learning models for stroke prediction, I thrive at the intersection of analytics and real-world impact.</p>
+        <div class="about-details">
+          <div class="detail-item">
+            <span class="detail-key">Email</span>
+            <a href="mailto:Usmanisalim78@gmail.com" class="detail-val">Usmanisalim78@gmail.com</a>
+          </div>
+          <div class="detail-item">
+            <span class="detail-key">Phone</span>
+            <span class="detail-val">+91 9326576059</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-key">Education</span>
+            <span class="detail-val">B.Sc CS — CGPA 8.38</span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-key">Currently</span>
+            <span class="detail-val">Pursuing M.Sc + MDS AI</span>
+          </div>
+        </div>
+        <div class="about-links">
+          <a href="http://www.linkedin.com/in/salim-usmani" target="_blank" class="social-link">LinkedIn ↗</a>
+          <a href="https://github.com/USalim78" target="_blank" class="social-link">GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-label">02 — Skills</div>
+    <h2 class="section-title">What I work with</h2>
+    <div class="skills-grid">
+      <div class="skill-card" data-delay="0">
+        <div class="skill-icon">🐍</div>
+        <div class="skill-name">Python</div>
+        <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+        <div class="skill-cat">Programming</div>
+      </div>
+      <div class="skill-card" data-delay="1">
+        <div class="skill-icon">🗄️</div>
+        <div class="skill-name">SQL / MySQL</div>
+        <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+        <div class="skill-cat">Database</div>
+      </div>
+      <div class="skill-card" data-delay="2">
+        <div class="skill-icon">📊</div>
+        <div class="skill-name">Power BI</div>
+        <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+        <div class="skill-cat">Visualization</div>
+      </div>
+      <div class="skill-card" data-delay="3">
+        <div class="skill-icon">📈</div>
+        <div class="skill-name">Tableau</div>
+        <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+        <div class="skill-cat">Visualization</div>
+      </div>
+      <div class="skill-card" data-delay="4">
+        <div class="skill-icon">📋</div>
+        <div class="skill-name">Excel</div>
+        <div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div>
+        <div class="skill-cat">Analytics</div>
+      </div>
+      <div class="skill-card" data-delay="5">
+        <div class="skill-icon">🤖</div>
+        <div class="skill-name">Machine Learning</div>
+        <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+        <div class="skill-cat">AI / ML</div>
+      </div>
+      <div class="skill-card" data-delay="6">
+        <div class="skill-icon">🔬</div>
+        <div class="skill-name">Jupyter / VS Code</div>
+        <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+        <div class="skill-cat">Tools & IDEs</div>
+      </div>
+      <div class="skill-card" data-delay="7">
+        <div class="skill-icon">☁️</div>
+        <div class="skill-name">Google Colab</div>
+        <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+        <div class="skill-cat">Cloud Tools</div>
+      </div>
+    </div>
+    <div class="soft-skills">
+      <h3>Soft Skills</h3>
+      <div class="tags">
+        <span>Analytical Thinking</span>
+        <span>Problem Solving</span>
+        <span>Adaptability</span>
+        <span>Quick Learning</span>
+        <span>Active Listening</span>
+        <span>Communication</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-label">03 — Experience</div>
+    <h2 class="section-title">Where I've worked</h2>
+    <div class="exp-card">
+      <div class="exp-left">
+        <div class="exp-company">Cognifyz Technologies</div>
+        <div class="exp-duration">1 Month Internship</div>
+        <a href="https://drive.google.com/file/d/1d8qbcGn_2AIPuUpYwHrORgBXp2Nds0bk/view?usp=sharing" target="_blank" class="cert-badge">View Certificate ↗</a>
+      </div>
+      <div class="exp-right">
+        <div class="exp-role">Power BI Intern</div>
+        <p class="exp-desc">Completed an intensive internship focused on data visualization and business intelligence using Microsoft Power BI. Designed and developed multiple interactive reports and dashboards to transform raw data into meaningful business insights for stakeholders.</p>
+        <div class="exp-tags">
+          <span>Power BI</span>
+          <span>Data Visualization</span>
+          <span>Business Intelligence</span>
+          <span>Dashboard Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-label">04 — Projects</div>
+    <h2 class="section-title">Selected Work</h2>
+    <div class="projects-grid">
+
+      <div class="project-card" data-index="01">
+        <div class="project-top">
+          <div class="project-num">01</div>
+          <div class="project-links">
+            <a href="https://github.com/USalim78/Excel-Data-Analysis-Project." target="_blank">GitHub ↗</a>
+          </div>
+        </div>
+        <h3 class="project-title">Excel Retail Sales Dashboard</h3>
+        <p class="project-desc">Interactive Retailers Sales Dashboard in Excel to visualize and analyze sales performance across multiple brands, retailers, and regions. Provides real-time insights into total sales, top-performing retailers, best-selling products, and monthly performance trends.</p>
+        <div class="project-tags">
+          <span>Excel</span>
+          <span>Data Analysis</span>
+          <span>Dashboards</span>
+          <span>Retail Analytics</span>
+        </div>
+        <div class="project-hover-line"></div>
+      </div>
+
+      <div class="project-card" data-index="02">
+        <div class="project-top">
+          <div class="project-num">02</div>
+          <div class="project-links">
+            <a href="https://github.com/USalim78/PowerBI-Movies-Dashboard-Salim.git" target="_blank">GitHub ↗</a>
+          </div>
+        </div>
+        <h3 class="project-title">Power BI Movies Dashboard</h3>
+        <p class="project-desc">Interactive Movies Profit & Ratings Dashboard in Power BI to analyze financial performance, audience insights, and predictive trends across genres, countries, decades, and directors. Features real-time KPIs, profit funnels, AI-driven influencers, anomaly detection, and dynamic Q&A.</p>
+        <div class="project-tags">
+          <span>Power BI</span>
+          <span>AI Analytics</span>
+          <span>KPIs</span>
+          <span>Anomaly Detection</span>
+        </div>
+        <div class="project-hover-line"></div>
+      </div>
+
+      <div class="project-card featured" data-index="03">
+        <div class="project-top">
+          <div class="project-num">03</div>
+          <div class="project-links">
+            <a href="https://github.com/USalim78/Stroke-Prediction-Using-Machine-Learning." target="_blank">GitHub ↗</a>
+          </div>
+        </div>
+        <h3 class="project-title">Stroke Prediction Using Machine Learning</h3>
+        <p class="project-desc">ML-powered system to analyze patient health data and predict stroke likelihood. Includes comprehensive data preprocessing, exploratory data analysis (EDA), and model training to identify key risk factors. Supports early risk detection and preventive healthcare decisions.</p>
+        <div class="project-tags">
+          <span>Python</span>
+          <span>Machine Learning</span>
+          <span>Healthcare AI</span>
+          <span>EDA</span>
+          <span>Predictive Modeling</span>
+        </div>
+        <div class="project-hover-line"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="section-label">05 — Certifications</div>
+    <h2 class="section-title">Credentials</h2>
+    <div class="certs-list">
+
+      <a href="https://drive.google.com/file/d/1P1zR7at-VG70Ep4l6CC9AN69tPJRy7le/view?usp=sharing" target="_blank" class="cert-row">
+        <div class="cert-left">
+          <div class="cert-name">Data Science & Analytics with AI</div>
+          <div class="cert-issuer">IT Vedant</div>
+        </div>
+        <div class="cert-right">
+          <div class="cert-year">2026</div>
+          <div class="cert-arrow">↗</div>
+        </div>
+      </a>
+
+      <a href="https://drive.google.com/file/d/1Yn0xVhmwabGuk_vrIJKDFZxC0XmNroIj/view?usp=sharing" target="_blank" class="cert-row">
+        <div class="cert-left">
+          <div class="cert-name">Advanced SQL</div>
+          <div class="cert-issuer">IT Vedant</div>
+        </div>
+        <div class="cert-right">
+          <div class="cert-year">2025</div>
+          <div class="cert-arrow">↗</div>
+        </div>
+      </a>
+
+      <a href="https://drive.google.com/file/d/1EIHbW5xKJ_jyUcqg0GkLN2ZnBtVHTWUw/view?usp=sharing" target="_blank" class="cert-row">
+        <div class="cert-left">
+          <div class="cert-name">Power BI</div>
+          <div class="cert-issuer">IT Vedant</div>
+        </div>
+        <div class="cert-right">
+          <div class="cert-year">2025</div>
+          <div class="cert-arrow">↗</div>
+        </div>
+      </a>
+
+      <a href="https://drive.google.com/file/d/1PXePwYptlzPExBY1LOq71nrCBo906K5E/view?usp=sharing" target="_blank" class="cert-row">
+        <div class="cert-left">
+          <div class="cert-name">Advanced Excel</div>
+          <div class="cert-issuer">IT Vedant</div>
+        </div>
+        <div class="cert-right">
+          <div class="cert-year">2025</div>
+          <div class="cert-arrow">↗</div>
+        </div>
+      </a>
+
+      <a href="https://drive.google.com/file/d/14d9uHI_k4sWkra0D2Gfl4xW8gFMovA1a/view?usp=sharing" target="_blank" class="cert-row">
+        <div class="cert-left">
+          <div class="cert-name">GenAI Powered Data Analytics Job Simulation</div>
+          <div class="cert-issuer">Forage</div>
+        </div>
+        <div class="cert-right">
+          <div class="cert-year">2025</div>
+          <div class="cert-arrow">↗</div>
+        </div>
+      </a>
+
+      <a href="https://drive.google.com/file/d/1rIsZbIezmXC8Y6NT_Cw52mWNXCZuARmu/view?usp=sharing" target="_blank" class="cert-row">
+        <div class="cert-left">
+          <div class="cert-name">Tableau Desktop Specialist</div>
+          <div class="cert-issuer">Udemy</div>
+        </div>
+        <div class="cert-right">
+          <div class="cert-year">2024</div>
+          <div class="cert-arrow">↗</div>
+        </div>
+      </a>
+
+      <a href="https://drive.google.com/file/d/1rGO67KYFocLT2oBTslajTQBnqxAjA51U/view?usp=sharing" target="_blank" class="cert-row">
+        <div class="cert-left">
+          <div class="cert-name">SQL — MySQL for Data Analytics & Business Intelligence</div>
+          <div class="cert-issuer">Udemy</div>
+        </div>
+        <div class="cert-right">
+          <div class="cert-year">2023</div>
+          <div class="cert-arrow">↗</div>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-label">06 — Contact</div>
+    <div class="contact-inner">
+      <div class="contact-big">Let's work<br/><em>together.</em></div>
+      <p class="contact-sub">Open to data analyst roles, internships, and freelance projects. Drop me a line.</p>
+      <div class="contact-links">
+        <a href="mailto:Usmanisalim78@gmail.com" class="contact-email">Usmanisalim78@gmail.com</a>
+        <div class="contact-socials">
+          <a href="http://www.linkedin.com/in/salim-usmani" target="_blank">LinkedIn ↗</a>
+          <a href="https://github.com/USalim78" target="_blank">GitHub ↗</a>
+          <a href="tel:+919326576059">+91 9326576059</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-left">© 2025 Mohd Salim Usmani</div>
+    <div class="footer-right">Built with ❤️ &amp; data</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
